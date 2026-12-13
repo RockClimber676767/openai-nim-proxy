@@ -25,7 +25,7 @@ const MODEL_MAPPING = {
   "glm-5": "z-ai/glm-5.3-flash",
   "deepseek-v4": "deepseek-ai/deepseek-v4.1-flash",
   "kimi": "moonshotai/kimi-k3.1-pro",
-  "minimax": "minimaxai/minimax-m3",
+  "minimax": "minimaxai/minimax-m3.1-flash",
   "mist": "mistralai/mistral-large-4-1t-a52b"
 };
 
