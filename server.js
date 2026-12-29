@@ -21,7 +21,7 @@ const MODEL_MAPPING = {
   "gpt-4o": "deepseek-ai/deepseek-v3.2",
   "claude-3-opus": "openai/gpt-oss-120b",
   "claude-3-sonnet": "openai/gpt-oss-20b",
-  "gemini-pro": "qwen/qwen3-next-80b-a3b-thinking",
+  "qwen": "qwen/qwen4-35b-a3b",
   "glm-5": "z-ai/glm-5.3-flash",
   "deepseek-v4": "deepseek-ai/deepseek-v4.1-flash",
   "kimi": "moonshotai/kimi-k3.1-pro",
